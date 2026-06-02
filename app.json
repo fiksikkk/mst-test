@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "Pro Calculator",
+    "slug": "rn-pro-calculator",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#f3efe4"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#f3efe4"
+      }
+    }
+  }
+}

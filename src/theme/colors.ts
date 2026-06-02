@@ -1,0 +1,17 @@
+export const colors = {
+  background: "#f3efe4",
+  surface: "#fffaf0",
+  surfaceStrong: "#ffffff",
+  text: "#1f1a14",
+  textMuted: "#6b6258",
+  accent: "#d96c3d",
+  accentPressed: "#bf5d32",
+  accentSoft: "#f8d9c8",
+  border: "#e4d8c8",
+  success: "#2f7d4a",
+  planHighlight: "#1f6f78",
+  calculatorKey: "#efe2d0",
+  calculatorKeyDark: "#dbc8ae",
+  danger: "#8f3a24",
+  overlay: "rgba(31, 26, 20, 0.08)",
+};
